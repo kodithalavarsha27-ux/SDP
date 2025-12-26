@@ -1,0 +1,45 @@
+/* ADMIN PAGE THEME */
+body {
+    background: #0a2a43;
+    color: #eee;
+    font-family: Arial;
+    margin: 0;
+}
+
+header {
+    background: #103c5a;
+    padding: 20px;
+    color: white;
+}
+
+nav a {
+    color: #bbdefb;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+section {
+    background: #14476c;
+    margin: 25px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+button {
+    background: #4fc3f7;
+    color: black;
+    padding: 10px 15px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 6px;
+}

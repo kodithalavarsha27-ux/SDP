@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart City | Admin</title>
+    <link rel="stylesheet" href="../cssfiles/admin.css">
+</head>
+<body>
+
+<header>
+    <h1>Admin Dashboard</h1>
+    <nav>
+        <a href="homepage.html">Home</a>
+        <a href="user.html">User</a>
+        <a href="infrastructure.html">Infrastructure</a>
+        <a href="amenities.html">Amenities</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Add City Service</h2>
+
+    <label>Service Name</label>
+    <input type="text" id="serviceName">
+
+    <label>Status</label>
+    <input type="text" id="serviceStatus">
+
+    <label>Description</label>
+    <textarea id="serviceDesc"></textarea>
+
+    <button onclick="addService()">Save Service</button>
+
+    <p id="adminMsg"></p>
+</section>
+
+<script src="../jsfiles/admin.js"></script>
+</body>
+</html>

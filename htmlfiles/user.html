@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart City | User</title>
+    <link rel="stylesheet" href="../cssfiles/user.css">
+</head>
+<body>
+
+<header>
+    <h1>User Portal</h1>
+    <nav>
+        <a href="homepage.html">Home</a>
+        <a href="admin.html">Admin</a>
+        <a href="infrastructure.html">Infrastructure</a>
+        <a href="amenities.html">Amenities</a>
+    </nav>
+</header>
+
+<section>
+    <h2>View City Services</h2>
+    <button onclick="loadServices()">Load Services</button>
+    <div id="serviceList"></div>
+</section>
+
+<section>
+    <h2>Report Issue</h2>
+    <textarea id="issueText" placeholder="Describe the issue"></textarea>
+    <button onclick="reportIssue()">Submit</button>
+    <p id="issueMsg"></p>
+</section>
+
+<script src="../jsfiles/user.js"></script>
+</body>
+</html>

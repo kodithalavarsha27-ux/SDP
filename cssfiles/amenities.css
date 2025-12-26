@@ -1,0 +1,34 @@
+/* AMENITIES PAGE THEME */
+body {
+    background: linear-gradient(to top right, #b388ff, #f8bbd0);
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+header {
+    background: rgba(0, 0, 0, 0.25);
+    padding: 20px;
+    color: white;
+    backdrop-filter: blur(4px);
+}
+
+nav a {
+    color: #ffffff;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.4);
+    padding: 20px;
+    margin: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(8px);
+}
+
+ul li {
+    font-size: 20px;
+    padding: 8px;
+    color: #4a148c;
+}

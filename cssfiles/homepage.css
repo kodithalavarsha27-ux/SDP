@@ -1,0 +1,28 @@
+/* HOME PAGE THEME */
+body {
+    margin: 0;
+    background: linear-gradient(to bottom right, #1d8cf8, #80d0ff);
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+header {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.2);
+    margin: 30px;
+    padding: 25px;
+    border-radius: 10px;
+    backdrop-filter: blur(6px);
+}
